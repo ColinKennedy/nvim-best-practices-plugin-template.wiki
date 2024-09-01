@@ -4,7 +4,7 @@ To use this template to write a Neovim plugin, in short, you clone this template
 
 Press ![Clone this template](https://github.com/user-attachments/assets/dbcea52c-e1e4-4aef-a9b8-ac5d7405f7ca) (Or use `gh repo create nvim-best-practices-plugin-template -p ColinKennedy/nvim-best-practices-plugin-template`)
 
-# Enable GitHub Repository Permissions
+# Customize Your GitHub Repository
 
 Some features require API keys for third-party services or repository write permission. For example:
 

@@ -1,14 +1,14 @@
 This page explains the directory / file structure of `nvim-best-practices-plugin-template`
 
 # Overview
-- [lua/plugin_template/lualine](https://github.com/ColinKennedy/nvim-best-practices-plugin-template/tree/main/lua/plugin_template/lualine) is [lualine.nvim](https://github.com/abzcoding/lualine.nvim) integration
+- [lua/lualine](https://github.com/ColinKennedy/nvim-best-practices-plugin-template/tree/main/lua/lualine) is [lualine.nvim](https://github.com/abzcoding/lualine.nvim) integration
 - [lua/plugin_template/_cli](https://github.com/ColinKennedy/nvim-best-practices-plugin-template/tree/main/lua/plugin_template/_cli) is for parsing `:PluginTemplate ...` and handles auto-complete
     - In the future this might get moved to a separate Lua package and "vendored" instead
 - [lua/plugin_template/_commands](https://github.com/ColinKennedy/nvim-best-practices-plugin-template/tree/main/lua/plugin_template/_commands) all command / subcommand logic goes here
 - [lua/plugin_template/_core](https://github.com/ColinKennedy/nvim-best-practices-plugin-template/tree/main/lua/plugin_template/_core) is extra files for better code re-use
 - [lua/plugin_template/_vendors](https://github.com/ColinKennedy/nvim-best-practices-plugin-template/tree/main/lua/plugin_template/_vendors) is third-party FOSS stuff that was added to aid plugin-template
 - [lua/plugin_template/health.lua](https://github.com/ColinKennedy/nvim-best-practices-plugin-template/tree/main/lua/plugin_template/health.lua) integrates the `:checkhealth` command
-- [lua/plugin_template/telescope](https://github.com/ColinKennedy/nvim-best-practices-plugin-template/tree/main/lua/plugin_template/telescope) is [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) integration
+- [lua/telescope](https://github.com/ColinKennedy/nvim-best-practices-plugin-template/tree/main/lua/telescope) is [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) integration
 - [spec/minimal_init.lua](https://github.com/ColinKennedy/nvim-best-practices-plugin-template/tree/main/spec/minimal_init.lua) is a helper file that sets up our unittests
 
 

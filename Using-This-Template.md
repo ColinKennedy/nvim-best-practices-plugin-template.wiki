@@ -8,8 +8,8 @@ Press ![Clone this template](https://github.com/user-attachments/assets/dbcea52c
 
 Some features require API keys for third-party services or repository write permission. For example:
 
-    - For auto-releases to LuaRocks, see [Releases](#releases)
-    - For documentation auto-generation, see [Documentation](#documentation)
+- For auto-releases to LuaRocks, see [Releases](#releases)
+- For documentation auto-generation, see [Documentation](#documentation)
 
 # Replace PluginTemplate With YourPlugin
 

@@ -1,0 +1,39 @@
+## llscheck
+This repository uses [llscheck](https://luarocks.org/modules/jeffzi/llscheck) to enforce the [LuaCATS Annotations](https://luals.github.io/wiki/annotations). We'd like to add `llscheck` as a GitHub workflow but there are two bugs right now that make it difficult
+
+- https://github.com/jeffzi/llscheck/issues/7
+- https://github.com/LuaLS/lua-language-server/issues/2905
+
+Once those two issues are fixed we'll update the repository to use `llscheck` natively.
+
+## COMMAND Mode Parsing (cmdparse)
+[cmdparse](https://github.com/ColinKennedy/nvim-best-practices-plugin-template/blob/main/lua/plugin_template/_cli/cmdparse/init.lua), which is inspired by [Python's argparse](https://docs.python.org/3/library/argparse.html) doesn't handle every known case yet. But it does a pretty good job in most cases.
+
+### Multiple Positional nargs=*/+ Parameters
+- If the user has a 1-or-more / 0-or-more and their count is exhausted and
+there is a flag in the middle, error parsing
+ - e.g. `PluginTemplate hello-world say phrase sadfasfasdf asdfsfd --repeat=3
+ sfdasfdasfddttt` should fail to parse if the phrase argument is count = 1 but
+ succeed if count = 2 or count = * / +
+
+
+Multiple positionals need to be handled
+For example
+```python
+parser = argparse.ArgumentParser()
+parser.add_argument("foo", nargs="*")
+parser.add_argument("bar", nargs="+")
+
+
+namespace = parser.parse_args(shlex.split("1 2 3 4"))
+print(namespace)
+# Namespace(foo=['1', '2', '3'], bar=['4'])
+```
+
+This above case isn't handled by the parser yet. Same sorts of issues it nargs
++ count at the same time
+
+### Fuzzymatching
+All of the text matching assumes "starts-with" as in "foo" matches "foot".
+But it'd be cool to allow fuzz matches like "floatation" too. That feature
+is begging for a contributor to add!

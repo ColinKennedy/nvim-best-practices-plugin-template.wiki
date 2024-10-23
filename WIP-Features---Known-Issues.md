@@ -37,3 +37,12 @@ This above case isn't handled by the parser yet. Same sorts of issues it nargs
 All of the text matching assumes "starts-with" as in "foo" matches "foot".
 But it'd be cool to allow fuzz matches like "floatation" too. That feature
 is begging for a contributor to add!
+
+### utf-8+
+We've added some unittests to see if utf-8 characters work and it seems to be fine.
+But the unittests for this are really sparse and may not work 100% correctly.
+
+### Dynamic Arguments
+A great feature of bash / shell scripting is being able to do sub-commands 
+like `echo "$(echo foo)"`. Currently `cmdparse` doesn't support this. But it'd
+be an awesome addition!

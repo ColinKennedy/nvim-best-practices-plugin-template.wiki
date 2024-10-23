@@ -1,30 +1,14 @@
-To use this template to write a Neovim plugin, in short, you clone this template, remove what you don't want, set the GitHub repository settings to enable what you do want, and then you're ready to extend the template for your needs.
+To use this template to write a Neovim plugin, in short, you clone this
+template, remove what you don't want, set the GitHub repository settings to
+enable what you do want, and then you're ready to extend the template for your
+needs.
 
 # Clone This Template
 
-Press ![Clone this template](https://github.com/user-attachments/assets/dbcea52c-e1e4-4aef-a9b8-ac5d7405f7ca) (Or use `gh repo create nvim-best-practices-plugin-template -p ColinKennedy/nvim-best-practices-plugin-template`)
-
-# Customize Your GitHub Repository
-
-Some features require API keys for third-party services or repository write permission. For example:
-
-- For auto-releases to LuaRocks, see [Releases](#releases)
-- For documentation auto-generation, see [Documentation](#documentation)
-
-# Replace PluginTemplate With YourPlugin
-
-There are several files that are named after this plugin and file contents that you'll want to change. The scripts can automate the process:
-
-```sh
-# Rename all files
-git mv lua/plugin_template lua/your_plugin
-git mv lua/telescope/_extensions/plugin_template lua/telescope/_extensions/your_plugin
-git mv spec/plugin_template spec/your_plugin
-find $PWD -type f | grep -v .git/ | xargs -I{} sh -c "rename --filename 's/nvim-best-practices-plugin-template/your-plugin.nvim/g ; s/plugin-template/your-plugin/ ; s/PluginTemplate/YourPlugin/ ; s/plugin_template/your_plugin/ ; s/ColinKennedy/YourUsername/' {}"
-
-# Rename all file contents
-find . -type f | grep -v .git/ | xargs sed -i 's/nvim-best-practices-plugin-template/your-plugin.nvim/g ; s/plugin-template/your-plugin/ ; s/PluginTemplate/YourPlugin/ ; s/plugin_template/your_plugin/ ; s/ColinKennedy/YourUsername/'
-```
+Press ![Clone this
+template](https://github.com/user-attachments/assets/dbcea52c-e1e4-4aef-a9b8-ac5d7405f7ca)
+(Or use `gh repo create nvim-best-practices-plugin-template -p
+ColinKennedy/nvim-best-practices-plugin-template`)
 
 # Remove Unwanted Features
 
@@ -34,7 +18,9 @@ In general that means
 - Remove plugin integrations if you don't want them:
 
 ## Removing lualine.nvim
-If you don't want a [lualine.nvim](https://github.com/nvim-lualine/lualine.nvim) status bar, run this:
+If you don't want
+a [lualine.nvim](https://github.com/nvim-lualine/lualine.nvim) status bar, run
+this:
 
 ```sh
 git rm -rf lua/lualine
@@ -43,7 +29,9 @@ git rm spec/plugin_template/lualine_spec.lua
 ```
 
 ## Removing telescope.nvim
-If you don't want [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) commands, run this:
+If you don't want
+[telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) commands,
+run this:
 
 ```sh
 git rm -rf lua/telescope
@@ -52,23 +40,50 @@ git rm spec/plugin_template/telescope_spec.lua
 ```
 
 ## Removing Built-In Commands
-This plugin comes with example commands that you probably won't want, make sure to remove them
+This plugin comes with example commands that you probably won't want, make sure
+to remove them.
 
 ```sh
 git rm -rf lua/plugin_template/_commands
 ```
 
+# Customize Your GitHub Repository
+
+Some features require API keys for third-party services or repository write
+permission. For example:
+
+- For auto-releases to LuaRocks, see [Releases](#releases)
+- For documentation auto-generation, see [Documentation](#documentation)
+
+# Replace PluginTemplate With YourPlugin
+
+There are several files that are named after this plugin and file contents that
+you'll want to change. The scripts can automate the process:
+
+```sh
+# Rename all files
+git mv lua/plugin_template lua/your_plugin
+git mv lua/telescope/_extensions/plugin_template lua/telescope/_extensions/your_plugin
+git mv spec/plugin_template spec/your_plugin
+find $PWD -type f | grep -v .git/ | grep -v .dependencies/ | xargs -I{} sh -c "rename --filename 's/nvim-best-practices-plugin-template/your-plugin.nvim/g ; s/plugin-template/your-plugin/ ; s/PluginTemplate/YourPlugin/ ; s/plugin_template/your_plugin/ ; s/ColinKennedy/YourUsername/' {}"
+
+# Rename all file contents
+find . -type f | grep -v .git/ | grep -v .dependencies/ | xargs sed -i 's/nvim-best-practices-plugin-template/your-plugin.nvim/g ; s/plugin-template/your-plugin/ ; s/PluginTemplate/YourPlugin/ ; s/plugin_template/your_plugin/ ; s/ColinKennedy/YourUsername/'
+```
+
 ## Replace TODO notes
 We've left a number of TODO notes labeled `TODO: (you)` that you'll want to address.
 
-The command below will find all of these TODO notes and show them in Neovim's quickfix.
+The command below will auto-find all of these TODO notes and show them in Neovim's quickfix so you can quickly cycle through them all.
 
 ```sh
 grep --recursive --line-number --word-regexp 'TODO: (you)' | nvim -q - -c "copen"
 ```
 
 # Extend Your New Plugin
-At this point, you've completely made this template your own plugin. Now go forth and add new Vim commands, mappings, configuration, unittests, or whatever else you'd like to create.
+At this point, you've completely made this template your own plugin. Congratulations!
+Now go forth and add new Vim commands, mappings, configuration, unittests, 
+or whatever else you'd like to create.
 
 # Appendix
 ## Releases
@@ -104,4 +119,3 @@ For this feature to work, the GitHub workflow must have write access to the repo
 
 You can also disable this feature by removing
 [documentation.yml](.github/workflows/documentation.yml).
-

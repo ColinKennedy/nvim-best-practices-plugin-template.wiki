@@ -1,3 +1,7 @@
+## Unittests
+Adding Windows support to the `test.yml` file but unfortunately I couldn't get
+it working easily. If someone inclined got it running that'd be awesome!
+
 ## llscheck
 This repository uses [llscheck](https://luarocks.org/modules/jeffzi/llscheck) to enforce the [LuaCATS Annotations](https://luals.github.io/wiki/annotations). We'd like to add `llscheck` as a GitHub workflow but there are two bugs right now that make it difficult
 

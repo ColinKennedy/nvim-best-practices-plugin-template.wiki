@@ -50,3 +50,11 @@ But the unittests for this are really sparse and may not work 100% correctly.
 A great feature of bash / shell scripting is being able to do sub-commands 
 like `echo "$(echo foo)"`. Currently `cmdparse` doesn't support this. But it'd
 be an awesome addition!
+
+## Tree-Sitter As A GitHub Workflow?
+This idea never made it past "this would be cool" but...
+
+We could use tree-sitter to query all files for syntax issues. And since tree-sitter
+also supports language injections it could even check potentially docstrings of files
+for [reStructuredText](https://devguide.python.org/documentation/markup/) syntax errors
+or things like that.

@@ -87,6 +87,19 @@ or whatever else you'd like to create.
 
 # Appendix
 ## Releases
+### Releases - GitHub
+To enable automatic uploads to [GitHub](https://github.com), you must:
+
+1. Go to your repository's Settings page
+
+2. Go to `Security` -> `Secrets and variables` -> `Actions`
+<img src="https://github.com/user-attachments/assets/78a77f55-00f4-4c91-af06-6e6d63d044cf" width="400" height="400">
+
+3. Press the `New repository secret` button. Call it `PERSONAL_ACCESS_TOKEN` (in the screenshot below this has already been done)
+<img src="https://github.com/user-attachments/assets/f892fce2-353b-47a2-a274-846552c99b2c" width="400" height="400">
+
+
+### Releases - LuaRocks
 To enable automatic uploads to [LuaRocks](https://luarocks.org), you must:
 
 1. Create a [LuaRocks API key](https://luarocks.org/settings/api-keys)
@@ -102,7 +115,7 @@ git tag -a v1.2.3 -m "Added an important bug fix"
 git push --tags
 ```
 
-[release.yml](.github/workflows/release.yml) will then make a release for you.
+[release.yml](.github/workflows/release-luarocks.yml) will then make a release for you.
 
 
 ## Documentation

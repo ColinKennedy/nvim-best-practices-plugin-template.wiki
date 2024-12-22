@@ -93,10 +93,37 @@ To enable automatic uploads to [GitHub](https://github.com), you must:
 1. Go to your repository's Settings page
 
 2. Go to `Security` -> `Secrets and variables` -> `Actions`
-<img src="https://github.com/user-attachments/assets/78a77f55-00f4-4c91-af06-6e6d63d044cf" width="400" height="400">
+<img src="https://github.com/user-attachments/assets/78a77f55-00f4-4c91-af06-6e6d63d044cf" width="300" height="300">
 
 3. Press the `New repository secret` button. Call it `PERSONAL_ACCESS_TOKEN` (in the screenshot below this has already been done)
-<img src="https://github.com/user-attachments/assets/f892fce2-353b-47a2-a274-846552c99b2c" width="400" height="400">
+<img src="https://github.com/user-attachments/assets/f892fce2-353b-47a2-a274-846552c99b2c" width="800" height="200">
+
+To complete this last step, you need a Personal Access Token to paste into here
+
+<img src="https://github.com/user-attachments/assets/f2ad0742-4168-455b-aef7-95cf918abdf5" width="400" height="300">
+
+
+#### Generating A Personal Access Token
+1. Go to https://github.com/settings/profile
+2. Go all the way to the bottom of the left side bar where it says `Developer settings`
+
+<img src="https://github.com/user-attachments/assets/d7e48958-9c7f-42b3-8bf5-b757f61096a5" width="500" height="300">
+
+3. Go to the left sidebar where it says `Personal access tokens` -> `Tokens (classic`
+
+<img src="https://github.com/user-attachments/assets/bf9cf792-63e3-4840-957a-21cf3dc7c558" width="500" height="300">
+
+4. Press `Generate new token [menu]` -> `Generate new token (classic)`
+
+<img src="https://github.com/user-attachments/assets/a07743ba-d76d-44be-aea2-63c84f101346" width="500" height="300">
+
+5. Add "repo" scopes
+
+<img src="https://github.com/user-attachments/assets/4cd3e07b-49cf-44de-bc42-0a80ebf4a9e9" width="500" height="300">
+
+6. Press `Generate token` at the bottom and then copy the created token string. Paste it into your repository's personal access token secrets.
+
+And you're done
 
 
 ### Releases - LuaRocks

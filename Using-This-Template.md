@@ -56,6 +56,13 @@ to remove them.
 git rm -rf lua/plugin_template/_commands
 ```
 
+## Removing Miscellaneous
+The nvim-best-practices-plugin-template repository has its own `CHANGELOG.md` that are useful for communicating changes but you won't actually want. in your new repository. Remove it with the command below:
+
+```sh
+git rm CHANGELOG.md
+```
+
 # Customize Your GitHub Repository
 
 Some features require API keys for third-party services or repository write

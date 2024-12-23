@@ -39,6 +39,15 @@ git rm spec/plugin_template/configuration_tools_telescope_spec.lua
 git rm spec/plugin_template/telescope_spec.lua
 ```
 
+## Removing Renovate
+Renovate is a useful GitHub opt-in feature for bumping your dependencies.
+It requires some extra setup (see [[Managing-Your-Plugin's-Dependencies-‐-Using-Renovate|Managing Your Plugin's Dependencies ‐ Using Renovate]]).
+If you don't want it at all though, run this:
+
+```sh
+git rm renovate.json
+```
+
 ## Removing Built-In Commands
 This plugin comes with example commands that you probably won't want, make sure
 to remove them.

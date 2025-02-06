@@ -102,6 +102,9 @@ Now go forth and add new Vim commands, mappings, configuration, unittests,
 or whatever else you'd like to create.
 
 # Appendix
+## GitHub Pages
+Head over to [Managing Your GitHub Pages](Managing-Your-GitHub-Pages) to learn more!
+
 ## Releases
 ### Releases - GitHub
 To enable automatic uploads to [GitHub](https://github.com), you must:

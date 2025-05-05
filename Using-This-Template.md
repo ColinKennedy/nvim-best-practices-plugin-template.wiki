@@ -10,6 +10,12 @@ template](https://github.com/user-attachments/assets/dbcea52c-e1e4-4aef-a9b8-ac5
 (Or use `gh repo create nvim-best-practices-plugin-template -p
 ColinKennedy/nvim-best-practices-plugin-template`)
 
+Once cloned, make sure to download any Lua-related dependencies so LSPs work as expected
+
+```sh
+make download-dependencies
+```
+
 # Remove Unwanted Features
 
 In general that means
